@@ -1155,3 +1155,6 @@ section.tarda::before {
     font-size: 0.85rem;
     line-height: 1.45;
 }
+
+/* les fotos de cada plat, sense transparència */
+img.plat { opacity: 1; }
