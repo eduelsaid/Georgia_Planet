@@ -1,6 +1,6 @@
 // Desa la web al mòbil per gastar menys dades i poder-la veure amb mala cobertura
 const CACHE='georgia-v1';
-const FITXERS=['./', 'carretera.webp', 'credits.html', 'dia1.html', 'dia2.html', 'dia3.html', 'dia4.html', 'dia5.html', 'estils.css', 'europa.webp', 'hivern.webp', 'index.html', 'menjar.html', 'metekhi.webp', 'mtskheta-hero.webp', 'nuvols.webp', 'recta.webp', 'taula.webp'];
+const FITXERS=['./', 'carretera.webp', 'credits.html', 'dia1.html', 'dia2.html', 'dia3.html', 'dia4.html', 'dia5.html', 'estils.css', 'europa.webp', 'hivern.webp', 'idioma.html', 'index.html', 'menjar.html', 'metekhi.webp', 'mtskheta-hero.webp', 'nuvols.webp', 'recta.webp', 'taula.webp'];
 
 self.addEventListener('install',e=>{
   self.skipWaiting();
